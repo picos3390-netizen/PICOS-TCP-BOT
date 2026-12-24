@@ -2290,9 +2290,9 @@ async def TcPChaT(ip, port, AutHToKen, key, iv, ready_event, region,
 [B][C][9370DB]━━━━━━━━━━━━━━━"""
 
                     h9 = """[B][C][FFD700]════════════════
-[C][B][FFFFFF]★ شيـ؁نوي  &  PICOS  ★
+[C][B][FFFFFF]★ CHINWI  &  PICOS  ★
 [B][C][FFD700]════════════════
-[FF0000][B] LOL
+[FF0000][B] Ｂ！ㅤ✿ㅤＴＥＡＭ
 [B][C][FFD700]════════════════"""
 
                     for m in (h1, h2, h3, h4, h5, h6, h7, h8, h9):
@@ -2308,7 +2308,7 @@ async def TcPChaT(ip, port, AutHToKen, key, iv, ready_event, region,
                 # /admin
                 # ═══════════════════════════════════════════════
                 elif inPuTMsG.strip() == "/admin":
-                    msg = f"""[b][c]{get_random_color()} ═══ شيـ؁نوي  &  PICOS ═══
+                    msg = f"""[b][c]{get_random_color()} ═══ CHINWI  &  PICOS ═══
 [b][c][FFFFFF]━━━━━━━━━━━━━━━━━━━━━━━
 [b][c][FF00FF]🎯 البوتات المتوفرة :
 [b][c][FFFFFF]✅ البوتات المميزة
