@@ -2233,7 +2233,7 @@ async def TcPChaT(ip, port, AutHToKen, key, iv, ready_event, region,
 [B][C][1E90FF]━━━━━━━━━━━━"""
 
                     h3 = """[B][C][FF8C00]━━━ الرقصات ━━━
-[C][B][FFFFFF]┣ ⬩➤ /e <uid> <emote> [00FFFF]» إرسال رقصة
+[C][B][FFFFFF]┣ ⬩➤ /e <uid> <1-477> [00FFFF]» إرسال رقصة
 [C][B][FFFFFF]┣ ⬩➤ /e <name> [00FFFF]» رقصة بالاسم
 [C][B][FFFFFF]┣ ⬩➤ /evo <uid> <1-21> [00FFFF]» رقصة إيفو
 [C][B][FFFFFF]┣ ⬩➤ /evos [00FFFF]» تفعيل الإيفو
@@ -2290,7 +2290,7 @@ async def TcPChaT(ip, port, AutHToKen, key, iv, ready_event, region,
 [B][C][9370DB]━━━━━━━━━━━━━━━"""
 
                     h9 = """[B][C][FFD700]════════════════
-[C][B][FFFFFF]★ PICOS  &  شيـ؁نوي  ★
+[C][B][FFFFFF]★ شيـ؁نوي  &  PICOS  ★
 [B][C][FFD700]════════════════
 [FF0000][B] LOL
 [B][C][FFD700]════════════════"""
@@ -2308,7 +2308,7 @@ async def TcPChaT(ip, port, AutHToKen, key, iv, ready_event, region,
                 # /admin
                 # ═══════════════════════════════════════════════
                 elif inPuTMsG.strip() == "/admin":
-                    msg = f"""[b][c]{get_random_color()} ═══ PICOS  &  شيـ؁نوي ═══
+                    msg = f"""[b][c]{get_random_color()} ═══ شيـ؁نوي  &  PICOS ═══
 [b][c][FFFFFF]━━━━━━━━━━━━━━━━━━━━━━━
 [b][c][FF00FF]🎯 البوتات المتوفرة :
 [b][c][FFFFFF]✅ البوتات المميزة
